@@ -1,0 +1,170 @@
+=================== verify_tables.py
+PASS T1 row1 = ndizbdizb...
+PASS T1 row2 starts isrl
+PASS T1 row1 tail repeats motif dizb
+PASS T1 row2 tail repeats motif lytr
+PASS T1 row3 tail repeats motif xiba
+PASS T1 row4 tail repeats motif qsrnplfdfzly
+PASS T1 row5 tail repeats motif ohqtauiducis
+T5 Leo (with Table III error planted) vs Reeds's printed rows 1-17: 3/612 cells differ: [(10, 8, 'y', 'g'), (10, 15, 'o', 'c'), (14, 17, 'r', 'k')]
+PASS T5 rows 1-17: <=3 isolated (non-propagating) copy slips, error cone reproduced
+PASS without planting, first cone cell is exactly Table III's (15,24)
+PASS SARTON ideal 10 rows x 36 identical (360 cells)
+PASS SARTON with planted error at (2,5): 360 cells identical
+PASS T13-24 codewords = reversed T1-12
+T1 vs Kupin Sloane-8 rows 1-6: 10/216 differ, of which 7 are g-for-q readings: [(2, 21, 'r', 'y'), (4, 12, 'l', 'k'), (6, 35, '?', 'g')]
+PASS T1 rows 1-6 match Kupin's Sloane 8 transcription up to g/q + <=3 slips
+ALL PASS
+=================== fvalues.py
+(A) f(W) = V(W) - k (mod 23), V = Section 18 verse values; matches per offset k:
+    {1: 23} -> k=1 gives 23/23
+    rule cost: log2(23) = 4.5 bits (the offset) vs 23*log2(23) = 104 bits for the raw table
+    null: 100k uniform random f-tables, best offset each: max 9/23, mean 3.33; analytic P(23/23) = 23^-22 = 1e-30
+    null: 100k shuffles of the true f multiset: max 11/23, mean 3.66
+    cross-check of V against 21 word-sums stated elsewhere in the treatise: 21 agree []
+(B) preface number = sum of verse values over the letter's NAME: 19/21 exact; misses (name, MS, predicted): {'r': ('er', 26, 27), 's': ('es', 23, 24)}
+(C) preface list vs successor table a->a+f(a), b->b+f(b), ...: 22/23; misses (W, MS, predicted): [('g', 'u', 'n')]
+    null: P(>=22/23 by chance, uniform letters) = 2e-29
+(D) closed forms in alphabet position x=1..23 (mod 23):
+    f takes the value 15 at 4 letters (k,u,x,y) and V takes 16 at the same 4, so no polynomial of
+    degree <= 3 over GF(23) can equal either (a degree-d polynomial hits a value <= d times). Exhaustive:
+    degree 1 (529 rules, 9.0 bits): best fit to f = 5/23; shuffled-f controls best = [4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6]
+    degree 2 (12167 rules, 13.6 bits): best fit to f = 6/23; shuffled-f controls best = [6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8]
+    degree 3 (279841 rules, 18.1 bits): best fit to f = 8/23; shuffled-f controls best = [7, 8, 8, 8, 8]
+    a*g^x+c (11638 rules, 13.5 bits): best fit to f = 6/23; shuffled-f controls best = [5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7]
+=================== radiorum.py
+par code    score reading decoded   names
+  1 NISRAM  6/6  S     NISRAM    AGLAPRIMOGENITUSON         rank among 23 triples: 1
+  2 ROELER  6/6  S     ROELER    REDEMPTORELYELOII          rank among 23 triples: 1
+  3 IOMIOT  6/6  S     IOMIOT    IUSTORUMGENITORBON         rank among 23 triples: 1
+  4 ISIAPO  4/6  S     SSSEAPO   MESSIASPANTONHOS           rank among 23 triples: 2
+  5 ORRASE  6/6  S     ORRASE    UERITASTHEONSPIRITUS       rank among 23 triples: 1
+  6 OSACUE  6/6  B     OSACUE    SOTHEYSANCTUSUNUS          rank among 23 triples: 1
+  7 XUAUIR  6/6  B     XUAUIR    RADIXUIRTUSLEO             rank among 23 triples: 1
+  8 RAOSAC  6/6  S     RAOSAC    AGYOSPARACLITUSALPHA       rank among 23 triples: 1
+  9 RSADUA  6/6  S     RSADUA    DAMADAISTRINUSSACERDOS     rank among 23 triples: 1
+ 10 ATROGA  6/6  S     ATROGA    IASIMGRATONSOTHER          rank among 23 triples: 1
+ 11 SDUOLO  6/6  S     SDUOLO    UITULUSSADAYOCCINOMOS      rank among 23 triples: 1
+ 12 ARICAA  5/6  S     ARICAH    GRISZONMISERICORSAGATHAY   rank among 23 triples: 1
+ 13 OSRESO  6/6  S     OSRESO    MEDIATORSERPENSSOLL        rank among 23 triples: 1
+ 14 NIEBOA  6/6  S     NIEBOA    GRISMAICTHECONIONECOB      rank among 23 triples: 1
+ 15 OIAIAE  6/6  S     OIAIAE    OMNIPOTENSGRISONUAU        rank among 23 triples: 1
+ 16 ITIABA  6/6  S     ITIABA    SAPIENTIADIUINITASBORAC    rank among 23 triples: 1
+ 17 ADAMIS  6/6  S     ADAMIS    LAPISYSUSDAMAD             rank among 23 triples: 1
+ 18 REUELA  3/6  S     RDUDLG    SOLUSGRIISDECONAGATABAII   rank among 23 triples: 1
+ 19 UISEUA  5/6  S     UISEUR    BOROCADODEGRISGRUSZEDE     rank among 23 triples: 1
+ 20 MERONF  6/6  S     MERONF    TERONMIRDECONALDELF        rank among 23 triples: 1
+ 21 ILIOSU  6/6  S     ILIOSU    NYSOARBURYLBUNEDIGI        rank among 23 triples: 1
+ 22 OYNIND  6/6  S     OYNIND    BURNYLSOARLYBURBURDICH     rank among 23 triples: 1
+ 23 IASULA  6/6  S     IASULA    LAELTORNASLAUAIUALI        rank among 23 triples: 1
+
+matched total: 131/138   exact (6/6): 19/23
+mismatched pairs (null): mean 1.75/6, max 5, exact 6/6: 0/506, >=5: 1
+permutation null (triples shuffled across paragraphs, 200000 draws): max total 74/138; P(total >= 131) <= 5.0e-06
+strict (Sloane numbers, Sloane spellings, positional): matched 112/138; mismatched mean 0.56/6 (x23 = 12.9/138)
+
+reconstructed index choices per letter under H (first spelling that contains all letters):
+  1 NISRAM AGLAPRIMOGENITUSON         12/18 7/13 16 6 1/4 8 | MS S: [12, 7, 16, 6, 1, 8]
+  2 ROELER REDEMPTORELIIELOII         1/9 8/16 2/4/10/14 11/15 2/4/10/14 1/9 | MS S: [9, 15, 2, 11, 4, 1]
+  3 IOMIOT IUSTORUMGENITORBON         1/12 5/14/17 8 1/12 5/14/17 4/13 | MS S: [1, 14, 8, 12, 17, 4]
+  4 ISIAPO MESSIASPANTONHOS           5 3/4/7/16 5 6/9 8 12/15 | MS S: [4, 16, 3, 2, 6, 8, 12]
+  5 ORRASE UERITASTHEONSPIRITUS       11 3/16 3/16 6 7/13/20 2/10 | MS S: [11, 16, 16, 6, 7, 2]
+  6 OSACUE SOTHEYSANCTUSUNUS          2 1/7/13/17 8 10 12/14/16 5 | MS S: [2, 17, 10, 8, 16, 5]
+  7 XUAUIR RADIXUIRTUSLEO             5 6/10 2 6/10 4/7 1/8 | MS S: [5, 6, 10, 4, 7]
+  8 RAOSAC AGIIOSPARACLITUSALPHA      9 1/8/10/17/21 5 6/16 1/8/10/17/21 11 | MS S: [8, 7, 4, 5, 20, 10]
+  9 RSADUA DAMADAISTRINUSSACERDOS     10/19 8/14/15/22 2/4/6/16 1/5/20 13 2/4/6/16 | MS S: [10, 8, 4, 20, 13, 2]
+ 10 ATROGA IASIMGRATONSOTHER          2/8 9/14 7/17 10/13 6 2/8 | MS S: [2, 9, 7, 10, 6, 8]
+ 11 SDUOLO UITULUSSADAIIOCCINOMOS     7/8/22 10 1/4/6 14/19/21 5 14/19/21 | MS S: [8, 10, 4, 13, 5, 20]
+ 12 ARICAA GRISZONMISERICORSAGATHAY   18/20/23 2/12/16 3/9/13 14 18/20/23 18/20/23 | MS S: [20, 12, 3, 14, 18, 22]
+ 13 OSRESO MEDIATORSERPENSSOLL        7/17 9/15/16 8/11 2/10/13 9/15/16 7/17 | MS S: [7, 9, 11, 13, 15, 17]
+ 14 NIEBOA GRISMAICTHECONIONECOB      14/17 3/7/15 11/18 21 13/16/20 6 | MS S: [17, 15, 11, 21, 20, 6]
+ 15 OIAIAE OMNIPOTENSGRISONUAU        1/6/15 4/13 18 4/13 18 8 | MS S: [6, 4, 18, 13, 18, 8]
+ 16 ITIABA SAPIENTIADIUINITASBORAC    4/8/11/13/15 7/16 4/8/11/13/15 2/9/17/22 19 2/9/17/22 | MS S: [8, 7, 11, 17, 19, 2]
+ 17 ADAMIS LAPISYSUSDAMAD             2/11/13 10/14 2/11/13 12 4 5/7/9 | MS S: [2, 14, 11, 12, 4, 7]
+ 18 REUELA SOLUSGRIISDECONAGATABAII   7 12 4 12 3 16/18/20/22 | MS S: [7, 11, 4, 11, 3, 17]
+ 19 UISEUA BOROCADODEGRISGRUSZEDE     17 13 14/18 10/20/22 17 6 | MS S: [17, 13, 14, 10, 17, 16]
+ 20 MERONF TERONMIRDECONALDELF        6 2/10/17 3/8 4/12 5/13 19 | MS S: [6, 2, 8, 12, 5, 19]
+ 21 ILIOSU NYSOARBURYLBUNEDIGI        17/19 11 17/19 4 3 8/13 | MS S: [19, 11, 19, 4, 3, 8]
+ 22 OYNIND BURNYLSOARLIIBURBURDICH    8 5 4 12/13/21 4 20 | MS S: [8, 5, 4, 20, 4, 19]
+ 23 IASULA LAELTORNASLAUAIUALI        15/19 2/9/12/14/17 10 13/16 1/4/11/18 2/9/12/14/17 | MS S: [19, 2, 10, 13, 18, 9]
+
+POST-HOC: single-letter-deletion spellings / one numeral emendation
+  4 ISIAPO <- ISIAPO  [4, 15, 4, 5, 7, 11] into MESIASPANTONHOS   [Mesias for Messias (Bodley numbers)]
+ 12 ARICAA <- ARICAA  [20, 12, 3, 14, 18, 22] into GRISZONMISERICORSAGATAY   [Agatay for Agathay]
+ 18 REUELA <- REUELA  [7, 11, 4, 11, 3, 17] into SOLUSGRISDECONAGATABAY   [Grisdecon for Griisdecon]
+ 19 UISEUA <- UISEUA  [17, 13, 14, 10, 17, 6] into BOROCADODEGRISGRUSZEDE   [last numeral xvi -> vi]
+exact decode allowing <=1 letter deletion in the names: matched 22/23, mismatched 0/506
+=================== sphere.py
+exact: 15/23 abefghilmnopqsz
+off by one: 3 krt
+differ (letter, Soyga, Vercelli): [('c', 27, 24), ('d', 29, 24), ('u', 16, 5), ('x', 16, 6), ('y', 16, 3)]
+Sigerist's consensus letters A,F,B,Z = 3: Soyga has [3, 3, 3, 3]
+control: Soyga's own 23 values shuffled across letters, 1000000 draws: mean 2.04 exact, max 11, P(>= 15) < 1e-06
+control: uniform random values 3..29: max 7, P(>= 15) < 1e-06
+=================== sphere9.py
+Bodley 718         18/23   differs: c:27/28 d:29/24 e:15/25 x:16/10 y:16/6
+Vercelli           15/23   differs: c:27/24 d:29/24 k:16/15 r:12/13 t:9/8 u:16/5 x:16/6 y:16/3
+BN n.a.l. 1616     13/23   differs: d:29/26 h:6/3 k:16/15 o:9/8 p:14/17 r:12/13 u:16/6 x:16/6 y:16/3 z:3/2
+Orleans 276        13/23   differs: c:27/22 d:29/24 k:16/15 l:21/25 m:23/24 o:9/8 p:14/None u:16/6 x:16/15 y:16/6
+BN 1616 Wick p172  12/23   differs: c:27/15 d:29/23 k:16/15 l:21/20 m:23/25 q:21/30 r:12/13 t:9/8 u:16/5 x:16/6 y:16/3
+BN 11411           11/23   differs: c:27/22 d:29/23 e:15/12 k:16/15 m:23/22 n:15/16 p:14/24 r:12/13 t:9/8 u:16/5 x:16/6 y:16/3
+BN 8663             6/23   differs: c:27/26 d:29/23 e:15/17 g:7/21 h:6/29 i:15/12 k:16/26 m:23/17 o:9/8 p:14/12 q:21/9 r:12/13 s:9/18 t:9/6 u:16/7 x:16/13 y:16/2
+Florence            5/23   differs: b:3/6 c:27/26 d:29/25 e:15/16 g:7/21 h:6/18 i:15/11 k:16/26 m:23/None n:15/11 p:14/12 q:21/9 r:12/13 s:9/14 t:9/6 u:16/7 x:16/12 y:16/2
+St Gall             2/23   differs: b:3/27 c:27/15 d:29/22 e:15/12 f:3/21 g:7/15 h:6/4 i:15/12 k:16/9 l:21/6 m:23/3 n:15/18 o:9/3 p:14/18 q:21/15 r:12/18 t:9/11 u:16/7 x:16/6 y:16/2 z:3/1
+Soyga values attested in none of the nine: [('d', 29), ('x', 16), ('y', 16)]
+vs per-letter majority of the nine: 15/23
+control (Soyga values shuffled, best of nine, 300000 draws): max 11; P(>= 18) < 3e-06
+closest pairs among the nine themselves: [(18, 'Vercelli', 'BN 1616 Wick p172'), (17, 'Vercelli', 'BN 11411'), (16, 'BN 11411', 'BN 1616 Wick p172'), (15, 'Vercelli', 'Bodley 718')] ... median 7
+=================== sphere_slips.py
+Soyga vs Bodley 718, letter by letter where they differ:
+  c  Soyga 27 xxvii   Bodley 28 xxviii  one-character slip: True   (values in the nine: [15, 22, 24, 26, 27, 28])
+  d  Soyga 29 xxviiii Bodley 24 xxiiii  one-character slip: True   (values in the nine: [22, 23, 24, 25, 26])
+  e  Soyga 15 xv      Bodley 25 xxv     one-character slip: True   (values in the nine: [12, 15, 16, 17, 25])
+  x  Soyga 16 xvi     Bodley 10 x       one-character slip: False  (values in the nine: [6, 10, 12, 13, 15])
+  y  Soyga 16 xvi     Bodley  6 vi      one-character slip: True   (values in the nine: [2, 3, 6])
+  Bodley 718         exact 18 + one-slip 4 = 22/23
+  Orleans 276        exact 13 + one-slip 8 = 21/23
+  Vercelli           exact 15 + one-slip 5 = 20/23
+  BN 11411           exact 11 + one-slip 8 = 19/23
+  BN n.a.l. 1616     exact 13 + one-slip 6 = 19/23
+  BN 1616 Wick p172  exact 12 + one-slip 5 = 17/23
+  BN 8663            exact  6 + one-slip 4 = 10/23
+  Florence           exact  5 + one-slip 4 =  9/23
+  St Gall            exact  2 + one-slip 1 =  3/23
+control (shuffled, best of nine, slips allowed, 200000 draws): mean 6.1, max 15; P(>= 22) < 5e-06
+=================== sphere_english.py
+candidate                                      exact  +slip
+Cotton Tiberius C. vi f.6v (raw; D xxviiii)    19/23  22/23
+red.4 (4aII,6aII,12aII)                        18/23  23/23
+Bodley 718                                     18/23  22/23
+red.5 (5aI,10aI)                               18/23  22/23
+Vercelli                                       15/23  20/23
+red.1 (texts 1,3)                              14/23  21/23
+red.2 (text 2)                                 14/23  19/23
+Orleans 276                                    13/23  21/23
+BN n.a.l. 1616                                 13/23  19/23
+red.3 (4aI,12aI)                               13/23  19/23
+red.7 (text 7)                                 12/23  19/23
+BN 1616 Wick p172                              12/23  17/23
+BN 11411                                       11/23  19/23
+Bodley 579 ff.49v-50r (A-O as edited)          11/23  14/23
+red.6 (6aI)                                     9/23  11/23
+BN 8663                                         6/23  10/23
+Florence                                        5/23   9/23
+St Gall                                         2/23   3/23
+
+Soyga vs Cotton Tiberius C. vi, differences:
+  c  Soyga xxvii (27)  Tiberius xxviii (28)  one-character slip: True  Soyga's value also in: ['BN n.a.l. 1616']
+  e  Soyga xv (15)  Tiberius xxv (25)  one-character slip: True  Soyga's value also in: ['BN 1616 Wick p172', 'BN n.a.l. 1616', 'Orleans 276', 'Vercelli']
+  x  Soyga xvi (16)  Tiberius x (10)  one-character slip: False  Soyga's value also in: ['red.4 (4aII,6aII,12aII)']
+  y  Soyga xvi (16)  Tiberius vi (6)  one-character slip: True  Soyga's value also in: nowhere
+  plus: raw Cotton Vitellius E. xviii (text 2/6aII) reads C xxvii = Soyga's 27 (editor emends to xxviii).
+  shared peculiarity: D xxviiii (29) -- editor treats it as an error for xxiii; Soyga has 29.
+Soyga values attested in no candidate (c=27 is raw Vitellius E. xviii): [('y', 16)]
+
+control: Soyga values shuffled, best of all 18 candidates, 200000 draws: exact max 11 (P(>=19) < 5e-06); exact-or-slip max 15 (P(>=22) < 5e-06)
+=================== leofric_warren.py
+Warren plate (corrected reading) vs Sigerist 'Bod. 718' column: 23/23
+Warren plate (on-the-line reading) vs Sigerist:                 22/23
+Soyga vs Leofric, corrected (C=28)    18/23   differs (Soyga/Leofric): c:27/28 d:29/24 e:15/25 x:16/10 y:16/6
+Soyga vs Leofric, on the line (C=27)  19/23   differs (Soyga/Leofric): d:29/24 e:15/25 x:16/10 y:16/6
