@@ -1,3 +1,14 @@
+# Update, 2026-12-07 (v1.3): what is already in print about BnF lat. 7486, and a graded comparison
+
+Jesse Tamburino. Working note, not peer reviewed. Novelty not established for anything here.
+
+- **Already in print (correction of emphasis in v1.2).** The contents of BnF lat. 7486 are described by David Juste: *Les Alchandreana primitifs* (2007), p. 360, and his catalogue of the BnF astrological manuscripts (2015), pp. 179-180. He identifies f. 70v as a summary of *Liber Alchandrei* 21 (the 28 parts and the name rule) and ff. 70v-74v as a summary of *Liber Alchandrei* 22 (the 28 judgments). He describes ff. 66v-67v as a sphere of life and death and compares it with BnF lat. 7351, ff. 12r-12v. So the presence of a Sphere beside Alchandreana material in that manuscript is his observation, not mine. What I add is the comparison with the Book of Soyga: Soyga's letter values against the two wheels, Soyga's judgments against those of lat. 7486, and the inference about Soyga's rule. I found no mention of Soyga in his 2007 volume (searched, not read in full) or in his 2015 catalogue.
+- **Soyga's nativity series, named.** If Juste's identification is right, Soyga's 28 judgments belong to the family of *Liber Alchandrei* chapter 22, and its name-and-mother's-name rule to chapter 21. I have not collated Soyga against his edition of those chapters.
+- **Graded comparison (rule registered before grading).** Two blind AI readers graded 98 pairs. Soyga's entry against the lat. 7486 judgment at the same position: 10 same, 10 related, 8 different, taking the lower of the two grades. Mismatched controls: 0 of 14 graded same or related. This replaces "a word-overlap count, not a collation" in v1.2. Limits: the readers are AI, and the lat. 7486 text is one AI transcription.
+- **Still not established:** Soyga's source; whether any of this is new to specialists.
+
+---
+
 # Update, 2026-12-07 (v1.2): corrections to v1.1, a re-run of the Paris comparison, and manuscripts that hold Soyga's ingredients together
 
 Jesse Tamburino. Working note, not peer reviewed. Novelty not established for anything here. Everything in section 2 was done after the v1.1 results were known and is labelled as such.
