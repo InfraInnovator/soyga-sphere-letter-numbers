@@ -1,4 +1,63 @@
+# Update, 2026-12-07 (v1.2): corrections to v1.1, a re-run of the Paris comparison, and manuscripts that hold Soyga's ingredients together
+
+Jesse Tamburino. Working note, not peer reviewed. Novelty not established for anything here. Everything in section 2 was done after the v1.1 results were known and is labelled as such.
+
+## 1. Corrections
+
+- **Redaction 4 (18 of 23).** Chardonnens's redaction 4 is an edited composite. Its X = 16 is the editor's emendation; the manuscript behind it (Cotton Vitellius E. xviii) reads 6. The count is unchanged, but that cell is not manuscript evidence.
+- **"Blind re-read by an independent model instance"** should read "by a second instance of the same AI model". It checks transcription, not judgment.
+- **The shuffle control.** `P < 5e-06` is not a strict bound. What was run: 0 of 200,000 shuffles reached 19 matches (95% upper bound about 1.5e-5). A harder test, which shuffles only the letters whose values vary between Sphere tables, gives 8 of 12 for Soyga, reached once in 1,000,000 draws.
+- **Latin *Arcandam*.** The work was first printed at Paris in 1542; the Latin I read is the 1553 printing.
+- **Riccardiana 905.** Juste reports its name rule as counted "per alphabetum Hebraicum". I have not seen the manuscript and do not know which letter values it uses.
+- **Dee.** Neither Sloane 8 nor Bodley 908 carries evidence of Dee's ownership (Roberts and Watson, additions of 2009, DM166: Sloane 8 "is Dee's book or a close copy of it"; both late sixteenth century, probably English).
+- **Reeds.** The printed version (2006) has now been read as well as the 1998 preprint. Neither mentions the Sphere, *Arcandam* or the Alchandreana.
+- **The code-word test** (name rule applied to 24 table code words, p = 0.25) has no power statement. Read it as "nothing seen", not "no effect".
+- The agreement rates quoted as "expected by chance" for star counts and mansion names in the *Arcandam* collation (12%, 5%) were estimated once and have not been re-derived.
+
+## 2. The Paris comparison re-run (post hoc)
+
+In v1.1 the entries of Soyga's numbered series were paired with BnF lat. 10271 by position, and my registered verdict was "same tradition, not shown to be a closer text" (13 of 28 graded the same text; the bar was 14). That verdict stands as registered.
+
+Afterwards I noticed that Soyga's entry 20 is near-verbatim Paris entry 21, not 20. So I registered and ran a second test, knowing this: each Soyga entry was compared with its positional Paris entry and with the two other Paris entries closest to it in vocabulary, plus 14 unrelated control pairs; two readers graded all 98 pairs without labels, and I took the lower grade wherever they differed.
+
+| | same text | related | different |
+|---|---|---|---|
+| Paired by position | 13 | 10 | 5 |
+| Best of the three candidates | 16 | 9 | 3 |
+| Control pairs (14) | 0 | 0 | 14 |
+
+- The readers agreed on 88 of 98 pairs (kappa 0.79) and never disagreed by more than one grade.
+- Soyga entries 5, 12, 15 and 20 match the next Paris entry (6, 11, 16, 21). Each of those Paris entries also matches its own positional Soyga entry, so the series is not simply shifted: some Paris entries contain material that Soyga divides between two entries.
+- The earlier bar would have been passed. Because the test was designed after seeing the data, and both readers are AI models of the same family, I do not change the verdict. It needs a collation by someone trained to do it.
+- **Star counts.** A second, blind reading of the Paris star counts for entries 10 to 28 agrees with the first in 18 of 19. Agreement with Soyga is 10 of 11 in entries 1 to 11 and 2 of 17 in entries 12 to 28, and re-pairing the text does not repair it. I cannot explain the break.
+- Juste's catalogue of the BnF astrological manuscripts (2015, pp. 193-194) dates lat. 10271 to 1476-1481, copied at Naples by Arnaud de Bruxelles. It does not mention Soyga.
+
+## 3. New observations
+
+**The names Soyga gives for the letter Y are Old French.** Soyga says "Y disponitur ita feus vel vi vel fis vel fui", and that its number follows the letters you write. Huon le Roi de Cambrai's thirteenth-century *Abecés par ekivoche* (ed. Långfors, vv. 377-380) says of Y: "maintes gens l'apelent fius ... de vi est ses renons"; the manuscripts also spell it "fix" and "fiex", and Långfors glosses both "fius" and "vi" as names of the letter. So Soyga is listing vernacular names of the letter, to be spelled out and summed. "Fui" I have not found. Inference only: whoever wrote Soyga's letter chart knew French letter names. This does not explain Y = 16.
+
+**Three French manuscripts that hold Soyga's ingredients together.** I found them by searching Juste's catalogue of the BnF astrological manuscripts (2015) for books that contain both a Sphere of Life and Death and an Alchandreana text, and then read the pages on Gallica. All readings are AI readings from the images; the two letter wheels were each read twice, blind.
+
+- **Paris, BnF lat. 7486** (fourteenth century, French; ark btv1b525265055). Within nine leaves it has all three:
+  - ff. 66v-67v, "Canon supra rotam Pictagore": name, weekday number and moon's age, divided by 30. Its letter wheel equals Soyga's values in 13 or 14 of 23 letters, depending on the reader (no shuffle of Soyga's values in 1,000,000 exceeds 11). It has Soyga's T = 9, where the continental tables have 8.
+  - f. 70v: "accipiat ... nomen suum et nomen matris sue ... et dividat per .28.", with two alphabets that are not Soyga's.
+  - ff. 70v-74v: 28 judgments "Qui natus fuerit in ...", one for each lunar mansion. Test registered after six had been read and before the other 22 were transcribed: for 8 of those 22, the Soyga entry at the same position is the closest of all 28 Soyga entries (about 0.5 expected; none of 100,000 mis-pairings reaches 8). Against Paris lat. 10271 the figure is 7 of 22. So Soyga, lat. 10271 and lat. 7486 carry versions of one 28-entry series in the same order; lat. 7486 has the short form.
+- **Paris, BnF lat. 7351** (fourteenth century, French; ark btv1b52000980p). f. 3r, at the head of a nativity text by signs: "Sume nomen eius et nomen matris sue per numerum huius alphabeti ... divide per .28." ff. 12r-12v, the next item: a Sphere of Pythagoras, divided by 30, whose wheel equals Soyga in 15 of 23 letters (no shuffle in 1,000,000 exceeds 10) and equals the lat. 7486 wheel in 21 of 23. Six of its eight differences from Soyga are one Roman-numeral character.
+- **Paris, BnF lat. 7349** (fifteenth century, southern France; ark btv1b100358724). f. 70r: a Sphere-type table of the continental kind (9 of 23 with Soyga). ff. 87r-87v: the sign of birth from the name and the mother's name, divided by 28. Its nativity text (ff. 24v-31v) is by the twelve signs and is not Soyga's.
+
+What this shows: the Sphere of Pythagoras of Soyga's branch, the mother's-name rule and the mansion nativities travelled together in French manuscripts of the fourteenth century. In those books the mother's name goes with division by 28 and its own alphabet, and division by 30 goes with the Sphere's alphabet and no mother's name. Soyga adds the mother's name, uses the Sphere's values and divides by 30. Inference: Soyga's rule merges the two neighbouring procedures, and its source was a compilation of this kind.
+
+What this does not show: that any of these three is Soyga's source. The closest letter table is still Cotton Tiberius C. vi (19 of 23); neither wheel has Soyga's C = 27, D = 29 or its 16 for U, X and Y; Soyga's nativity text is far longer than lat. 7486's and gives star counts, which lat. 7486 does not. The sentence in v1.1, "I have not found a manuscript that has both", is withdrawn. Juste (2000, 2007) discusses lat. 7486 among the Alchandreana manuscripts; I have not read what he says about its Sphere, and none of this may be new to specialists.
+
+## 4. Still not established
+
+Novelty of either link; Soyga's exemplar; the route; any connection with Dee beyond the book itself; whether Dee owned an *Arcandam* (his printed-book catalogue, Roberts and Watson 1990, is unread). All collation grades and manuscript readings here are AI readings, not checked by a specialist; the comparison with lat. 7486's nativities is a word-overlap count, not a collation. If any of this is already in print, please tell me so I can cite it.
+
+---
+
 # Update, 2026-12-05 (v1.1): corrections to v1.0, and a second source for Soyga
+
+> **Note (2026-12-07):** this is the v1.1 text of 2026-12-05, kept as published. Several statements in it are corrected or superseded in the v1.2 update above.
 
 Jesse Tamburino. Working note, not peer reviewed. Novelty not established for anything here.
 
